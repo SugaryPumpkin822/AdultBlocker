@@ -1,0 +1,34 @@
+{
+  "model_sha256": "3cb5840eec78a3bc08b7a163727907b5a582b6dadd0a0ebd5fa7ade19a9d0325",
+  "model_bytes": 1049028,
+  "parameters": 1048577,
+  "ut1_commit": "03501c64d230df9d84124176558d758351027be1",
+  "majestic_used": false,
+  "examples": {
+    "train": 234209,
+    "validation": 21456,
+    "test": 30755
+  },
+  "C": 16.0,
+  "test_threshold_0.5": {
+    "precision": 0.9899,
+    "recall": 0.9473,
+    "f1": 0.9681,
+    "false_positive_rate": 0.0108,
+    "tn": 14402,
+    "fp": 157,
+    "fn": 854,
+    "tp": 15342
+  },
+  "test_threshold_0.85": {
+    "precision": 0.9981,
+    "recall": 0.9254,
+    "f1": 0.9604,
+    "false_positive_rate": 0.0019,
+    "tn": 14531,
+    "fp": 28,
+    "fn": 1208,
+    "tp": 14988
+  },
+  "python_latency_ms_including_features": 0.048
+}

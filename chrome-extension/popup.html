@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>PornBlock</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header><img src="icons/icon32.png" alt=""><h1>PornBlock</h1></header>
+  <p id="connection">Connecting…</p>
+  <p><strong id="domain">No website</strong><br><span id="decision"></span></p>
+  <button id="report" disabled>Report website</button>
+  <div id="form" hidden>
+    <label>Category
+      <select id="category">
+        <option value="adult_content">Adult content</option>
+        <option value="explicit_imagery">Explicit imagery</option>
+        <option value="adult_services">Adult services</option>
+        <option value="suspicious_redirect">Suspicious adult-content redirect</option>
+        <option value="incorrect_classification">Incorrect website classification</option>
+        <option value="other">Other</option>
+      </select></label>
+    <label>Reason (optional)<textarea id="comment" maxlength="300"></textarea></label>
+    <button id="submit">Submit report</button>
+  </div>
+  <p id="result" role="status"></p>
+  <a href="#" id="dashboard">Open PornBlock dashboard</a>
+  <script src="validation.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

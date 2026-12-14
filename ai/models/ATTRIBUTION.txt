@@ -1,0 +1,2 @@
+Model weights in this folder are derived from UT1 blacklists (Universite Toulouse Capitole, F. Prigent),
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/

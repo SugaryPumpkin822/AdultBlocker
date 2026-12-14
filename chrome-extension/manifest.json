@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "PornBlock Reporter",
+  "version": "0.1.0",
+  "description": "Report websites to the local PornBlock application for review.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAto2Ztx1Uil46MMToCaFsuklAHX7WvyO2fflOO5Dp9edZ/rBKRGaJt+Kp2S2Fl0DcB1HOy73c7mVc52Aue+1Ir66W+19eDu0wuvkyCnzZaLsBAoEYP83eVQMF2MOYIKMAC33Z+SYFG4yBYNc9lAAfORFzJvkQqYZxbas+RblEKC6g6ASELdkmolIBdimNfjg8tfewWyctgED2mR0UwfIQ7YW2aNfKJvv7DfZys1rIkQyE+S+qLkuePVODl2BMFfEclvVcT2D93bKZsvpFffxgK4Ggj3vhoFvMxaOWtx8xEKZyhywA2U1rCYTF+oNulmqysAGHT53aJzRDt8fYBN7qDwIDAQAB",
+  "permissions": ["activeTab", "nativeMessaging"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html", "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png" } },
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}
